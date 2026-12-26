@@ -26,6 +26,3 @@ Anahtarlar GitHub'a yüklenmedi. Çalıştırmak için kodun yanına şu dosyala
 python github_issue_takipcisi.py
 ```
 Grafik penceresi açılır, kapatınca kod devam eder.
-
-## Videolar ve bağlantılar
-- YouTube anlatım videosu: (buraya eklenecek)
